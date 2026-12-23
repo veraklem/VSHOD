@@ -10,8 +10,6 @@ export const site = {
   claim: 'Микробиологические решения для растений, урожая и почвы',
   developer: 'INBIOLAB',
   developerUrl: 'https://inbiolab.ru',
-  /** Оператор/владелец бренда. Реквизиты (ИНН, ОГРНИП) — TODO(client), см. README. */
-  legalName: 'ИП Проскурянова Мария',
   locale: 'ru_RU',
   contacts: {
     email: 'info@inbiolab.ru',
